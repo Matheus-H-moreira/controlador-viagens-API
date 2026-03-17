@@ -1,0 +1,6 @@
+@DriverTrips.API_HostAddress = http://localhost:5196
+
+GET {{DriverTrips.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
