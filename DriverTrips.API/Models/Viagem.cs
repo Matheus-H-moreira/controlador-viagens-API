@@ -7,10 +7,10 @@ namespace DriverTrips.API.Models
         public int Id { get; set; }
         public DateOnly Data { get; set; }
         public int RotaId { get; set; }
-        public TimeSpan Duracao { get; set; }
+        public TimeSpan DuracaoRota { get; set; }
         public int MotoristaId { get; set; }
         
         public Rota Rota { get; set; }
-        public Motorista Moto { get; set; }
+        public Motorista Motorista { get; set; }
     }
 }

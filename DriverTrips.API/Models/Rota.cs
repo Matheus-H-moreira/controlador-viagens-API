@@ -10,6 +10,6 @@ namespace DriverTrips.API.Models
         [Required]
         public string LocalChegada { get; set; } = string.Empty;
         public decimal Distancia { get; set; }
-        public TimeSpan Duracao { get; set; }
+        public TimeSpan DuracaoMedia { get; set; }
     }
 }
