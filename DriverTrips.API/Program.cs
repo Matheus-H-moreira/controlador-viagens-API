@@ -1,4 +1,5 @@
 using DriverTrips.API.Data;
+using DriverTrips.API.EndPoints;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -21,5 +22,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.MapMotoristaEndPoints();
 
 app.Run();
